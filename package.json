@@ -1,0 +1,28 @@
+{
+  "name": "pumpfun-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time pump.fun and PumpSwap monitoring dashboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "probe": "node scripts/probe-live.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "https-proxy-agent": "^7.0.6",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4",
+    "ws": "^8.18.3"
+  }
+}
